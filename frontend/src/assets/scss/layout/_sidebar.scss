@@ -1,0 +1,25 @@
+@use '../abstracts/variables' as *;
+
+
+/* ===================== Start Dashboard ===================== */
+
+.sidebar {
+    ul {
+        li {
+            border-bottom: 1px solid rgba(6, 17, 35, 0.2);
+            margin-bottom: 2px;
+
+            a {
+                display: block;
+                padding: 10px;
+                color: $primary-black;
+
+                &:hover {
+                    color: $primary-color
+                }
+            }
+        }
+    }
+}
+
+/* ====================== End Dashboard ====================== */

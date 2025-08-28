@@ -1,0 +1,52 @@
+@use '../abstracts/variables' as *;
+
+/* ===================== Start section Two ===================== */
+
+.product {
+    .card-img {
+        overflow: hidden;
+        border-radius: 10px;
+
+        img {
+            border-radius: 10px;
+            -webkit-border-radius: 10px;
+            -moz-border-radius: 10px;
+            -ms-border-radius: 10px;
+            -o-border-radius: 10px;
+            transition: all 0.3s ease-out;
+            -webkit-transition: all 0.3s ease-out;
+            -moz-transition: all 0.3s ease-out;
+            -ms-transition: all 0.3s ease-out;
+            -o-transition: all 0.3s ease-out;
+        }
+    }
+
+    &:hover {
+        img {
+            scale: 1.2
+        }
+    }
+
+    .card-body {
+        padding: 0;
+
+        a {
+            font-size: $font-size-link;
+
+            &:hover {
+                color: $primary-color;
+            }
+        }
+
+        .price {
+            font-size: $font-size-link;
+            padding-bottom: 20px;
+
+            span {
+                color: rgba($primary-black, 0.5)
+            }
+        }
+    }
+}
+
+/* ===================== End section Two ===================== */

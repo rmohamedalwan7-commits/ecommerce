@@ -1,0 +1,23 @@
+@use '../abstracts/variables' as *;
+
+
+
+/* ===================== Start product ===================== */
+
+.product-detail {
+    .mySwiper {
+        .swiper-slide {
+            height: auto !important
+        }
+    }
+
+    .price {
+        font-weight: bold;
+
+        span {
+            color: rgba($color: $primary-black, $alpha: 0.50);
+        }
+    }
+}
+
+/* ===================== End product ===================== */

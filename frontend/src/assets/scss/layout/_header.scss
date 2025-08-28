@@ -1,0 +1,19 @@
+@use '../abstracts/variables' as *;
+
+
+/* ==================== Start Header ==================== */
+
+header {
+    .navbar-expand-lg {
+        .navbar-nav {
+            .nav-link {
+                padding: 10px 15px;
+                font-size: $font-size-link;
+                font-weight: $font-weight-500;
+                color: $primary-black
+            }
+        }
+    }
+}
+
+/* ===================== End Header ===================== */

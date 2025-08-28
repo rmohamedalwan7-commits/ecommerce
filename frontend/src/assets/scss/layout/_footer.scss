@@ -1,0 +1,31 @@
+@use '../abstracts/variables' as *;
+
+
+
+/* ===================== Start Footer ===================== */
+
+footer {
+    background-color: $tertiary-color;
+
+    h2 {
+        font-size: $font-size-h2;
+    }
+
+    ul {
+        li {
+            margin-bottom: 10px;
+
+            a {
+                font-size: $font-size-link;
+                color: $primary-white;
+            }
+        }
+    }
+
+    .spotlight {
+        border-top: 1px solid rgba($primary-white, 0.10);
+        border-bottom: 1px solid rgba($primary-white, 0.10);
+    }
+}
+
+/* ===================== End Footer ===================== */

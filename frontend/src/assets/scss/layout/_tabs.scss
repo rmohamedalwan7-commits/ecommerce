@@ -1,0 +1,8 @@
+@use '../abstracts/variables' as *;
+
+.nav-tabs {
+    .nav-link {
+        color: $primary-black;
+    }
+}
+
